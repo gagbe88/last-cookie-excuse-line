@@ -3,7 +3,7 @@
 
 from pathlib import Path
 
-LINE = "I was testing it for freshness. It was fresh. Very fresh. All of it."
+LINE = "I was testing the last Christmas cookie for freshness. It was fresh. Very fresh. All of it."
 LIMIT = 120
 OUTPUT_DIRS = (Path("/output"), Path("output"))
 
